@@ -1,0 +1,8 @@
+{
+  "name": "rance-x",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node tests/site.cjs && cd public && node ../tests/reader.cjs"
+  }
+}

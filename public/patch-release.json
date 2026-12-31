@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "edition": "Japanese PC 1.04",
+  "releaseUrl": "https://github.com/MAO-TLs/rance-x/releases/tag/v1.0.0",
+  "downloadUrl": "https://github.com/MAO-TLs/rance-x/releases/download/v1.0.0/Rance_X_MAO_English_v1.0.0.zip",
+  "filename": "Rance_X_MAO_English_v1.0.0.zip",
+  "size": 685008290,
+  "sha256": "d9ae253a41eb18ae7fb9fa233c93e374d323a3d043f2cdf4671d7402703c9ddc",
+  "patchSha256": "cd17e26c83e48d7feffe2024df9544f1b4e3883409f394125ffd78952c6d3ff5",
+  "patchSize": 715444567,
+  "scripts": 3274,
+  "passages": 164370,
+  "runtimeCheck": "Tested under CrossOver on macOS. Native Windows testing and a full playthrough are still pending."
+}

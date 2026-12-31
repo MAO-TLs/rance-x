@@ -1,0 +1,37 @@
+RANCE X — MAO Translations · v1.0.0
+Japanese PC edition 1.04 · 64-bit Windows
+https://mao-tls.github.io/rance-x/
+
+Tested under CrossOver on macOS. Native Windows testing and a full playthrough are still pending.
+
+01  Check your copy
+Install the Japanese PC edition and update it to 1.04. Open the folder containing Rance10.exe and check that Version.txt reads 1.04.
+
+02  Back up your saves
+Close the game. Copy Documents\AliceSoft\ランス１０\SaveData to a safe place. The Japanese and English editions share this folder.
+
+03  Run the patcher
+Extract the ZIP. Run Rance-X-English-Patch-1.04.exe and select the original Rance10.exe. Choose a writable folder outside the game with at least 4.2 GB free.
+
+04  Start Rance X
+When verification finishes, open Rance X - MAO English and run Rance X.exe. Keep the original Japanese installation.
+
+What’s included?
+The patch translates the story, choices, menus and in-game graphics. The ZIP contains the Windows patcher, instructions and a checksum. You supply the game.
+
+The patcher can’t verify my files
+Check the version and select a clean Japanese installation. Modified or missing files can prevent verification. If the output folder already exists, choose a different parent folder.
+
+The window title is in Japanese
+Start Rance X.exe in the English folder. Launching Rance10.exe directly uses the Japanese title.
+
+Can I keep my saves?
+Yes. Back up your saves before switching editions. Some older save comments may retain their original wording.
+
+How do I switch back?
+Close the game and launch the original Japanese copy. To remove the English edition, delete only the separate Rance X - MAO English folder. Keep your saves.
+
+Patcher SHA-256
+cd17e26c83e48d7feffe2024df9544f1b4e3883409f394125ffd78952c6d3ff5
+
+Report problems to maotranslations@gmail.com with a screenshot and the steps to reproduce them.

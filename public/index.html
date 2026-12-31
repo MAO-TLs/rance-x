@@ -1,38 +1,84 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RANCE X · Midnight JST · MAO Translations</title>
-<meta name="description" content="Happy New Year from MAO Translations. Rance X in English, January 1, 2027 at midnight JST.">
-<meta property="og:image" content="https://mao-tls.github.io/rance-x/chaos.webp">
-<link rel="icon" href="./favicon.png">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#051913;color:#fcfff9;font-family:Georgia,serif}
-main{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:5vh 7vw;background:linear-gradient(90deg,#031c17ee,#031c1790 41%,transparent 72%),linear-gradient(0deg,#031b15ba,transparent 42%),url(./chaos.webp) 74% center/cover}
-a,small,footer{font:750 clamp(11px,1.1vw,16px) system-ui;letter-spacing:.18em;color:#c8f1d6;text-transform:uppercase;text-decoration:none}h1{font-size:clamp(52px,10vw,164px);letter-spacing:-.065em;line-height:1;margin:.15em 0 .32em;font-weight:400}p{font-size:clamp(17px,1.7vw,28px);margin:.7em 0;color:#e8f7ed}
-#clock{font:500 clamp(40px,5.4vw,95px)/1.2 ui-monospace,monospace;letter-spacing:-.05em;color:#ceffdc}footer{font-size:11px}
-@media(max-width:720px){main{background:linear-gradient(0deg,#031b15 2%,#031b15ea 34%,transparent 73%),url(./chaos.webp) 81% top/auto 60% no-repeat;justify-content:flex-end;gap:6vh}header{margin-bottom:auto;text-shadow:0 1px 5px black}h1{font-size:18vw}small{font-size:10px}}
-</style></head><body>
-<main><header><a href="/">MAO Translations</a></header>
-<section><small>An English translation by MAO</small><h1>RANCE X</h1>
-<div id="clock" role="timer">00:00:00</div>
-<p id="status">January 1, 2027 · Midnight JST</p></section>
-<footer>Happy New Year from MAO</footer></main>
-<script>
-const deadline=Date.parse('2027-01-01T00:00:00+09:00');
-async function refresh(){
- try{
- const u='./?launch='+Date.now();
- const res=await fetch(u,{cache:'no-store'});
- if(res.ok&&(await res.text()).includes('class="hero-actions"')){location.replace(u);return}
- }catch{}
- setTimeout(refresh,15000);
-}
-function tick(){
- const t=Math.max(0,Math.ceil((deadline-Date.now())/1000));
- document.getElementById('clock').textContent=[Math.floor(t/3600),Math.floor(t/60)%60,t%60].map(n=>String(n).padStart(2,'0')).join(':');
- if(t){setTimeout(tick,250);return}
- document.getElementById('status').textContent='Launching now. This page will refresh automatically.';
- refresh();
-}
-tick();
-</script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#061d17" />
+  
+  <meta name="description" content="Download MAO’s English patch for Rance X on Windows, or read the English and Japanese scripts side by side." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MAO Translations" />
+  <meta property="og:title" content="Rance X | MAO Translations" />
+  <meta property="og:description" content="Download MAO’s English patch for Rance X on Windows, or read the English and Japanese scripts side by side." />
+  <meta property="og:url" content="https://mao-tls.github.io/rance-x/" />
+  <meta property="og:image" content="https://mao-tls.github.io/rance-x/chaos.webp" />
+  <meta property="og:image:alt" content="Chaos beneath the stars on a grassy hillside" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://mao-tls.github.io/rance-x/" />
+  <title>Rance X | MAO</title>
+  <link rel="icon" href="./favicon.png" type="image/png" />
+  <link rel="stylesheet" href="./publication-base.css" />
+  <link rel="stylesheet" href="./mao-publication-template.css" />
+  <link rel="stylesheet" href="./styles.css?v=v1.0.0" />
+  <link rel="stylesheet" href="./wordmark.css?v=20261030" />
+  <link rel="stylesheet" href="./publication-v2.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <img class="hero-backdrop" src="./chaos.webp" width="2172" height="724" alt="" fetchpriority="high" />
+      <img class="hero-backdrop hero-backdrop-soft" src="./chaos.webp" width="2172" height="724" alt="" aria-hidden="true" />
+      <nav class="nav shell" aria-label="Primary navigation">
+        <a class="wordmark" href="/">MAO Translations</a>
+        <div class="nav-links"><a href="./" aria-current="page">Release</a><a href="./script/">Script</a><a href="https://github.com/MAO-TLs/rance-x">GitHub</a></div>
+      </nav>
+      <div class="hero-grid shell">
+        <div class="hero-copy">
+          <p class="eyebrow">An English translation by MAO</p>
+          <h1 data-single-title id="title">RANCE X</h1>
+          <p class="dek">The Monster Army has invaded, and humanity has put Rance in charge. Read MAO’s English translation of <em>Rance X</em> alongside the original Japanese PC script.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://github.com/MAO-TLs/rance-x/releases/download/v1.0.0/Rance_X_MAO_English_v1.0.0.zip">Download English patch <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="./script/">Read script <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="compatibility">Japanese PC edition 1.04 required · 64-bit Windows · <span id="download-size">685.0 MB</span> · <a href="#install">Installation instructions</a> · <a href="https://github.com/MAO-TLs/rance-x/releases/tag/v1.0.0">Release notes</a></p>
+        </div>
+        <div aria-hidden="true"></div>
+      </div>
+    </section>
+    <section class="release-strip" aria-label="Release information"><div class="shell release-grid">
+      <div><span class="release-label">Patch version</span><strong>v1.0.0</strong></div>
+      <div><span class="release-label">Coverage</span><strong>Script and UI</strong></div>
+      <div><span class="release-label">Reader passages</span><strong>164,370</strong></div>
+      <div><span class="release-label">Status</span><strong>Released</strong></div>
+    </div></section>
+    <section class="section shell" id="read">
+      <div class="section-heading"><p class="eyebrow">Read online</p><h2>Browse the script</h2><p>Compare the Japanese text and MAO English across 3,274 scenes. Browse by quest or character, search either language and open results in context.</p></div>
+      <a class="text-link" href="./script/">Open the script reader <span aria-hidden="true">→</span></a>
+    </section>
+    <section class="install-section" id="install"><div class="section shell">
+      <div class="install-heading"><div class="section-heading"><p class="eyebrow">Installation</p><h2>Install the English patch</h2></div><p class="install-requirement">The patcher creates a separate English copy. Both editions use the same saves.</p></div>
+      <ol class="install-steps"><li><span>01</span><div><h3>Check your copy</h3><p>Install the Japanese PC edition and update it to 1.04. Open the folder containing <code>Rance10.exe</code> and check that <code>Version.txt</code> reads 1.04.</p></div></li>
+<li><span>02</span><div><h3>Back up your saves</h3><p>Close the game. Copy <code>Documents\AliceSoft\ランス１０\SaveData</code> to a safe place. The Japanese and English editions share this folder.</p></div></li>
+<li><span>03</span><div><h3>Run the patcher</h3><p>Extract the ZIP. Run <code>Rance-X-English-Patch-1.04.exe</code> and select the original <code>Rance10.exe</code>. Choose a writable folder outside the game with at least 4.2 GB free.</p></div></li>
+<li><span>04</span><div><h3>Start Rance X</h3><p>When verification finishes, open <code>Rance X - MAO English</code> and run <code>Rance X.exe</code>. Keep the original Japanese installation.</p></div></li></ol>
+      <p><a class="text-link" href="./patch-installation.txt">Read the complete installation guide <span aria-hidden="true">→</span></a></p>
+      <div class="support-grid"><details><summary>What’s included?</summary><p>The patch translates the story, choices, menus and in-game graphics. The ZIP contains the Windows patcher, instructions and a checksum. You supply the game.</p></details>
+<details><summary>The patcher can’t verify my files</summary><p>Check the version and select a clean Japanese installation. Modified or missing files can prevent verification. If the output folder already exists, choose a different parent folder.</p></details>
+<details><summary>The window title is in Japanese</summary><p>Start <code>Rance X.exe</code> in the English folder. Launching <code>Rance10.exe</code> directly uses the Japanese title.</p></details>
+<details><summary>Can I keep my saves?</summary><p>Yes. Back up your saves before switching editions. Some older save comments may retain their original wording.</p></details>
+<details><summary>How do I switch back?</summary><p>Close the game and launch the original Japanese copy. To remove the English edition, delete only the separate <code>Rance X - MAO English</code> folder. Keep your saves.</p></details></div>
+      <aside class="install-warning"><strong>Compatibility</strong><p>Tested under CrossOver on macOS. Native Windows testing and a full playthrough are still pending.</p></aside>
+      <details class="checksum-details"><summary>Verify the download</summary><p>Compare the SHA-256 of <code>Rance_X_MAO_English_v1.0.0.zip</code> with the value below.</p><p><code id="download-sha">d9ae253a41eb18ae7fb9fa233c93e374d323a3d043f2cdf4671d7402703c9ddc</code></p><p><a class="text-link" href="./SHA256SUMS.txt">Download checksum</a></p></details>
+      <p class="report-link">Found a problem? <a href="mailto:maotranslations@gmail.com">Email MAO</a> with your game version, operating system and a screenshot or reader line link.</p>
+    </div></section>
+    <section class="section shell credits-section" aria-labelledby="credits-heading">
+      <div class="section-heading"><p class="eyebrow">Credits</p><h2 id="credits-heading">MAO Translations</h2></div>
+      <dl class="credits"><div><dt>Project Lead</dt><dd>MAO</dd></div><div><dt>Translator</dt><dd>GPT-6.3 Astra</dd></div><div><dt>Special Thanks</dt><dd>The People</dd></div></dl>
+    </section>
+    <footer><div class="shell footer-inner"><p>MAO Translations publishes unofficial, noncommercial fan translations. Original works and trademarks belong to their respective owners.</p><p>A legally acquired copy of <em>Rance X</em> is required.</p></div></footer>
+  </main>
+  <script type="module" src="./release.mjs"></script>
+</body>
+</html>
