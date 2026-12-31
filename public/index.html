@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RANCE X · Midnight JST · MAO Translations</title>
+<meta name="description" content="Happy New Year from MAO Translations. Rance X in English, January 1, 2027 at midnight JST.">
+<meta property="og:image" content="https://mao-tls.github.io/rance-x/chaos.webp">
+<link rel="icon" href="./favicon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#051913;color:#fcfff9;font-family:Georgia,serif}
+main{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:5vh 7vw;background:linear-gradient(90deg,#031c17ee,#031c1790 41%,transparent 72%),linear-gradient(0deg,#031b15ba,transparent 42%),url(./chaos.webp) 74% center/cover}
+a,small,footer{font:750 clamp(11px,1.1vw,16px) system-ui;letter-spacing:.18em;color:#c8f1d6;text-transform:uppercase;text-decoration:none}h1{font-size:clamp(52px,10vw,164px);letter-spacing:-.065em;line-height:1;margin:.15em 0 .32em;font-weight:400}p{font-size:clamp(17px,1.7vw,28px);margin:.7em 0;color:#e8f7ed}
+#clock{font:500 clamp(40px,5.4vw,95px)/1.2 ui-monospace,monospace;letter-spacing:-.05em;color:#ceffdc}footer{font-size:11px}
+@media(max-width:720px){main{background:linear-gradient(0deg,#031b15 2%,#031b15ea 34%,transparent 73%),url(./chaos.webp) 81% top/auto 60% no-repeat;justify-content:flex-end;gap:6vh}header{margin-bottom:auto;text-shadow:0 1px 5px black}h1{font-size:18vw}small{font-size:10px}}
+</style></head><body>
+<main><header><a href="/">MAO Translations</a></header>
+<section><small>An English translation by MAO</small><h1>RANCE X</h1>
+<div id="clock" role="timer">00:00:00</div>
+<p id="status">January 1, 2027 · Midnight JST</p></section>
+<footer>Happy New Year from MAO · 18+</footer></main>
+<script>
+const deadline=Date.parse('2027-01-01T00:00:00+09:00');
+async function refresh(){
+ try{
+ const u='./?launch='+Date.now();
+ const res=await fetch(u,{cache:'no-store'});
+ if(res.ok&&(await res.text()).includes('class="hero-actions"')){location.replace(u);return}
+ }catch{}
+ setTimeout(refresh,15000);
+}
+function tick(){
+ const t=Math.max(0,Math.ceil((deadline-Date.now())/1000));
+ document.getElementById('clock').textContent=[Math.floor(t/3600),Math.floor(t/60)%60,t%60].map(n=>String(n).padStart(2,'0')).join(':');
+ if(t){setTimeout(tick,250);return}
+ document.getElementById('status').textContent='Launching now. This page will refresh automatically.';
+ refresh();
+}
+tick();
+</script></body></html>
